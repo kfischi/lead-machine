@@ -1,0 +1,17 @@
+{
+  "_comment": "Placeholder — import actual n8n workflow JSON files here. Two workflows expected: lead-capture and chat-relay.",
+  "workflows": [
+    {
+      "id": "lead-capture",
+      "name": "Lead Capture → Perfex CRM",
+      "description": "Receives lead from /api/lead, enriches, and creates contact in Perfex via REST API",
+      "status": "PLACEHOLDER"
+    },
+    {
+      "id": "chat-relay",
+      "name": "Chat Relay → Claude",
+      "description": "Receives chat message, calls Claude API, returns reply",
+      "status": "PLACEHOLDER"
+    }
+  ]
+}
