@@ -1,0 +1,15 @@
+# Law Firm — Business OS Template
+
+This site is built on the Business OS Template (Next.js 16, next-intl, RTL/LTR).
+
+## Contact
+For legal inquiries: contact@example.com
+
+## Sections
+- /he — Hebrew homepage (default)
+- /en — English homepage
+- /he/legal/privacy — Privacy policy
+- /he/legal/accessibility — Accessibility statement (Israeli Standard 5568)
+
+## AI Usage
+This site uses an AI chat assistant for general legal questions only. It does not provide legal advice.

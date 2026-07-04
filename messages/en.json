@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "siteName": "Law Firm",
+    "tagline": "Professional & Personal Legal Counsel"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Practice Areas",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "accessibility": "Accessibility Statement"
+  },
+  "hero": {
+    "headline": "Legal Counsel That Puts You First",
+    "subheadline": "Years of experience, personal commitment, proven results",
+    "cta": "Free Consultation"
+  },
+  "services": {
+    "title": "Practice Areas",
+    "subtitle": "Specialists in a wide range of legal matters",
+    "items": {
+      "family": "Family Law",
+      "real_estate": "Real Estate",
+      "corporate": "Corporate Law",
+      "labor": "Employment Law",
+      "criminal": "Criminal Defense",
+      "civil": "Civil Litigation"
+    }
+  },
+  "about": {
+    "title": "About the Firm",
+    "description": "Our firm has guided private and business clients through complex legal matters for over 20 years."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Full Name",
+    "phone": "Phone",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send",
+    "success": "Your message was sent, we will be in touch shortly",
+    "error": "An error occurred, please try again"
+  },
+  "chat": {
+    "placeholder": "Ask a legal question...",
+    "title": "Quick Consultation",
+    "welcome": "Hello! How can I help you today?"
+  },
+  "cookie": {
+    "message": "We use cookies to improve your browsing experience.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last Updated"
+    },
+    "accessibility": {
+      "title": "Accessibility Statement",
+      "standard": "Israeli Standard 5568"
+    }
+  }
+}
